@@ -258,4 +258,17 @@ For commercial licensing or redistribution permissions, please contact the autho
 
 If you use PPPx in your work, please cite it via its Zenodo DOI:
 
-> Yuanxin Pan. *YuanxinPan/PPPx_bin*. Zenodo. https://doi.org/10.5281/zenodo.12759169
+> Yuanxin Pan (2024). *pppx-dev/pppx*. Zenodo. https://doi.org/10.5281/zenodo.12759169
+
+BibTeX:
+
+```bibtex
+@software{pan2024pppx,
+  author    = {Yuanxin Pan},
+  title     = {pppx-dev/pppx},
+  year      = {2024},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.12759169},
+  url       = {https://doi.org/10.5281/zenodo.12759169},
+}
+```

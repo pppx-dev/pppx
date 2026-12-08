@@ -71,17 +71,18 @@ terms, do not download, install, or use the Software.
    work that uses, relies on, or presents results produced with the Software
    shall acknowledge such use by citing the Software via its Zenodo record:
 
-       Yuanxin Pan. YuanxinPan/PPPx_bin. Zenodo.
+       Yuanxin Pan (2024). pppx-dev/pppx. Zenodo.
        https://doi.org/10.5281/zenodo.12759169
 
    BibTeX:
 
-       @software{pppx_bin,
-         author       = {Yuanxin Pan},
-         title        = {YuanxinPan/PPPx\_bin},
-         publisher    = {Zenodo},
-         doi          = {10.5281/zenodo.12759169},
-         url          = {https://doi.org/10.5281/zenodo.12759169},
+       @software{pan2024pppx,
+         author    = {Yuanxin Pan},
+         title     = {pppx-dev/pppx},
+         year      = {2024},
+         publisher = {Zenodo},
+         doi       = {10.5281/zenodo.12759169},
+         url       = {https://doi.org/10.5281/zenodo.12759169},
        }
 
 
