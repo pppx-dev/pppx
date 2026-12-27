@@ -251,7 +251,9 @@ PPPx is distributed as a **closed-source binary** and is **free for academic,
 research, and educational use only**. Commercial use and redistribution of the
 binary are **not permitted**. See the [LICENSE](LICENSE) file for the full terms.
 
-For commercial licensing or redistribution permissions, please contact the author.
+For commercial licensing, contact [support@pppx.dev](mailto:support@pppx.dev).
+See [Commercial use](https://pppx.dev/docs/license#commercial-use) for what to
+include in your request.
 
 
 ## Citation
